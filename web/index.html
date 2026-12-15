@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rikaito</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- ヘッダー -->
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="header-brand">
+          <span class="brand-logo">💡</span>
+          <h1 id="screen-title" class="screen-title">rikaito</h1>
+        </div>
+        <div class="header-actions">
+          <button
+            type="button"
+            id="page-draw-btn"
+            class="page-draw-btn hidden"
+            aria-label="ページに描き込む"
+            title="ページ全体に描き込む"
+            aria-pressed="false"
+            disabled
+          ><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg><span>描く</span></button>
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            aria-label="カラーテーマを切り替え"
+            title="Gruvbox Dark / Light 切替"
+          >☀</button>
+          <!-- history:start -->
+          <a
+            id="history-link"
+            href="/sessions"
+            target="_blank"
+            rel="noopener"
+            class="history-link-btn"
+            title="保存されたセッションの履歴を新しいタブで開く"
+          >履歴</a>
+          <!-- history:end -->
+          <button
+            type="button"
+            id="close-session-btn"
+            class="close-session-btn"
+            aria-label="対話を終了"
+            title="対話を終了して内蔵HTTPサーバーを停止"
+            disabled
+          >終了</button>
+        </div>
+      </div>
+      <div class="status-strip">
+        <div class="status-strip-inner">
+          <div id="connection-status" class="connection-status status-connecting" title="SSE接続状態">
+            <span class="status-dot"></span>
+            <span class="status-text">接続中...</span>
+          </div>
+          <span class="status-sep" aria-hidden="true"></span>
+          <span class="status-label">状態</span>
+          <div id="status-badge" role="status" class="status-badge badge-loading">
+            <span class="badge-dot"></span>
+            <span class="badge-text">読み込み中...</span>
+          </div>
+          <button type="button" id="turn-open" aria-haspopup="dialog" hidden>前のターンへ</button>
+          <button type="button" id="export-btn" class="hidden" title="タイトルと本文をHTMLファイルに保存">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+            HTML保存
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="app-main">
+      <div id="ai-progress" class="status-banner idle-banner hidden" role="status"></div>
+      <!-- 初期待機中バナー -->
+      <div id="idle-banner" class="status-banner idle-banner hidden" role="status" aria-live="polite">
+        <span class="banner-icon" aria-hidden="true">💤</span>
+        <div class="banner-content">
+          <strong>AIからの画面提示を待っています</strong>
+          <span class="banner-sub">新しい画面が届くと自動で表示されます</span>
+        </div>
+      </div>
+
+      <!-- 終了済みバナー -->
+      <div id="closed-banner" class="status-banner closed-banner hidden" role="status" aria-live="polite">
+        <span class="banner-icon" aria-hidden="true">✅</span>
+        <div class="banner-content">
+          <strong>対話は終了しました</strong>
+          <span class="banner-sub">表示中の説明・図・表はそのまま見返せます（再読み込みすると切断されます）</span>
+          <span id="history-hint" class="banner-sub hidden">履歴を見るには、端末で <code>rikaito serve-history</code> を実行し、表示された URL を開いてください。保存先を変更した場合は同じ <code>--data-dir</code> を指定します。</span>
+        </div>
+      </div>
+
+      <!-- 説明エリア (body_html) -->
+      <section id="body-section" class="card body-card hidden">
+        <p id="body-interaction-hint" class="hidden">本文の文字を選ぶと、その箇所に質問できます。図に印をつけるには「描く」。</p>
+        <div id="body-content" class="body-content"></div>
+      </section>
+
+      <div id="previous-drafts" class="hidden" role="status"></div>
+
+      <!-- 回答フォーム -->
+      <form id="response-form" class="response-form hidden">
+        <!-- 質問リストエリア -->
+        <div id="questions-container" class="questions-container"></div>
+
+        <!-- 全体コメントカード -->
+        <section class="card note-card" id="note-card">
+          <label for="note-input" class="section-label">
+            <span class="label-title">全体コメント・追加の指示</span>
+          </label>
+          <textarea
+            id="note-input"
+            name="note"
+            class="note-textarea"
+            rows="3"
+          ></textarea>
+          <small id="image-hint"></small>
+          <div id="image-editor" hidden>
+            <small>画像をドラッグして枠で囲めます。枠は画像に合成して送信します。</small>
+            <div class="image-stage">
+              <img id="image-preview" alt="添付する画像" draggable="false" hidden>
+              <canvas id="image-overlay" aria-label="添付画像に枠を描く"></canvas>
+            </div>
+            <button type="button" class="helper-btn" id="image-undo" disabled>最後の枠を取り消す</button>
+            <button type="button" class="helper-btn" id="image-remove">画像を削除</button>
+          </div>
+        </section>
+
+        <label id="keep-image-row" class="hidden"><input type="checkbox" id="keep-image"> 前の添付画像を再送する（新しい画像を添付すると差し替え）</label>
+        <section id="answer-actions" class="card hidden">
+          <button type="button" id="withdraw" class="helper-btn">取り消して編集</button>
+          <div id="corrections" aria-live="polite"></div>
+          <div id="correct-form" class="hidden">
+            <label for="correction" class="section-label">回答の訂正</label>
+            <textarea id="correction" class="note-textarea" rows="2"></textarea>
+            <small>元の回答を残し、変更点を追送します。AI は次の提示前に訂正を取得できます。</small>
+            <button type="button" id="correct" class="helper-btn">訂正を送信</button>
+          </div>
+        </section>
+
+        <!-- エラーメッセージ通知 -->
+        <div id="error-message" class="error-banner hidden" role="alert">
+          <span class="error-icon">⚠️</span>
+          <div class="error-content">
+            <p id="error-text" class="error-text"></p>
+          </div>
+          <button type="button" id="dismiss-error-btn" class="dismiss-btn" aria-label="閉じる">&times;</button>
+        </div>
+
+        <!-- 送信アクションエリア -->
+        <div id="submit-actions">
+          <p id="answer-send-hint">回答・全体コメントと一緒に、残した描き込みも送ります。</p>
+          <div class="form-actions">
+            <div class="actions-hint">
+              入力があるときは <kbd id="submit-shortcut-mod" class="kbd-key">Ctrl</kbd> + <kbd class="kbd-key">Enter</kbd> で送信 / <kbd class="kbd-key">Shift</kbd> + <kbd class="kbd-key">Enter</kbd> で改行
+            </div>
+            <button type="submit" id="submit-btn" class="submit-btn" aria-describedby="answer-send-hint">
+              <span class="submit-spinner hidden" id="submit-spinner"></span>
+              <span id="submit-btn-text">回答を送信</span>
+            </button>
+          </div>
+        </div>
+      </form>
+    </main>
+
+    <!-- フッター -->
+    <footer class="app-footer">
+      <p class="footer-text">rikaito &mdash; Interactive AI-Human Dialogue Workspace</p>
+    </footer>
+  </div>
+
+  <dialog id="close-session-dialog" class="card" aria-labelledby="close-session-title" aria-describedby="close-session-description">
+    <h2 id="close-session-title">対話を終了しますか？</h2>
+    <p id="close-session-description">未送信の入力は AI に送られません。</p>
+    <form method="dialog">
+      <button type="submit" class="submit-btn" value="back" autofocus>入力へ戻る</button>
+      <button type="submit" class="close-session-btn" value="end">終了する</button>
+    </form>
+  </dialog>
+
+  <dialog id="turn-dialog" aria-label="この対話の過去のターン">
+    <nav aria-label="ターン移動">
+      <button type="button" id="turn-prev">前へ</button>
+      <span id="turn-position" aria-live="polite"></span>
+      <button type="button" id="turn-next">次へ</button>
+      <button type="button" id="turn-latest" autofocus>最新へ</button>
+    </nav>
+    <div id="turn-message" role="status"></div>
+    <div id="history-content"></div>
+  </dialog>
+
+  <aside id="page-draw-bar" aria-label="ページへの描き込み" hidden>
+    <div class="page-draw-tools" role="group" aria-label="描画ツール">
+      <button type="button" class="draw-tool-btn" data-tool="pen" aria-label="ペン"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg></button>
+      <button type="button" class="draw-tool-btn" data-tool="rect" aria-label="矩形"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/></svg></button>
+      <button type="button" class="draw-tool-btn" data-tool="line" aria-label="直線"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="19" x2="19" y2="5"/><circle cx="5" cy="19" r="1.6" fill="currentColor" stroke="none"/><circle cx="19" cy="5" r="1.6" fill="currentColor" stroke="none"/></svg></button>
+      <button type="button" id="page-draw-undo" aria-label="戻す"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+      <button type="button" id="page-draw-clear" aria-label="全て消す"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg></button>
+    </div>
+    <div class="page-draw-actions" role="group" aria-label="描画を終える">
+      <button type="button" id="page-draw-return" aria-describedby="page-draw-return-hint">残して回答に戻る</button>
+      <button type="button" id="page-draw-comment" disabled>コメントを書く</button>
+    </div>
+    <p id="page-draw-return-hint">残した描き込みは回答に添えて送ります。</p>
+  </aside>
+  <aside id="comment-bar" aria-label="本文への質問" hidden>
+    <button id="comment-detail" type="button">「詳しく」を送る</button>
+    <button id="comment-write" type="button">コメントを書く</button>
+    <button id="comment-inbox" type="button"></button>
+  </aside>
+  <dialog id="comment-sheet" aria-labelledby="comment-title">
+    <header><strong id="comment-title" tabindex="-1">本文への質問</strong></header>
+    <div id="comment-history"></div>
+    <form id="comment-form"><label for="comment-input">質問・コメント</label>
+      <textarea id="comment-input" class="note-textarea" rows="3"></textarea>
+      <p id="comment-send-hint">この箇所のコメントだけを送ります。回答の下書きは残ります。</p>
+      <button type="submit" aria-describedby="comment-send-hint">コメントを送信</button>
+    </form>
+  </dialog>
+  <script src="/sanitize.js"></script>
+  <script src="/draw-render.js"></script>
+  <script src="/charts.js"></script>
+  <script src="/code.js"></script>
+  <script src="/table.js"></script>
+  <script src="/tabs.js"></script>
+  <script src="/steps.js"></script>
+  <script src="/vendor/mermaid.min.js"></script>
+  <script src="/mermaid.js"></script>
+  <script src="/comments.js"></script>
+  <script src="/draw.js"></script>
+  <script src="/export.js"></script>
+  <script src="/theme.js"></script>
+  <script src="/history.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

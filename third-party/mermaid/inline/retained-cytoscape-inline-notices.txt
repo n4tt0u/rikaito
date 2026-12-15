@@ -1,0 +1,47 @@
+Copyright and license notices retained in four adapted components of Cytoscape.js 3.28.1. The notices below were extracted from the upstream Mermaid 10.9.3 npm bundle, verified unchanged in 10.9.8 and independently matched to the specific Cytoscape.js source files at its npm gitHead. The named works are attributed as recorded upstream; this does not assert another full standalone package is bundled.
+
+—— thenable ——
+https://github.com/cytoscape/cytoscape.js/blob/3eb3e1278c9f30b52deadc7c5b6d44df33fcc62f/src/promise.js
+/*!
+Embeddable Minimum Strictly-Compliant Promises/A+ 1.1.1 Thenable
+Copyright (c) 2013-2014 Ralf S. Engelschall (http://engelschall.com)
+Licensed under The MIT License (http://opensource.org/licenses/MIT)
+*/
+
+—— jquery-event ——
+https://github.com/cytoscape/cytoscape.js/blob/3eb3e1278c9f30b52deadc7c5b6d44df33fcc62f/src/event.js
+/*!
+    	  Event object based on jQuery events, MIT license
+
+    	  https://jquery.org/license/
+    	  https://tldrlegal.com/license/mit-license
+    	  https://github.com/jquery/jquery/blob/master/src/event.js
+    	  */
+
+—— bezier ——
+https://github.com/cytoscape/cytoscape.js/blob/3eb3e1278c9f30b52deadc7c5b6d44df33fcc62f/src/core/animation/cubic-bezier.js
+/*! Bezier curve function generator. Copyright Gaetan Renaudeau. MIT License: http://en.wikipedia.org/wiki/MIT_License */
+
+—— framer-spring ——
+https://github.com/cytoscape/cytoscape.js/blob/3eb3e1278c9f30b52deadc7c5b6d44df33fcc62f/src/core/animation/spring.js
+/*! Runge-Kutta spring physics function generator. Adapted from Framer.js, copyright Koen Bok. MIT License: http://en.wikipedia.org/wiki/MIT_License */
+
+MIT permission text for the Thenable fragment (the copyright notice is the original one reproduced above):
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

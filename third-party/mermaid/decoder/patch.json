@@ -1,0 +1,31 @@
+{
+  "upstream": {
+    "bytes": 3337857,
+    "sha256": "8d607d7ef1d077a8aa202e18e62212bfa992c68bfeabc5cf45d51a128fe6675d"
+  },
+  "edits": [
+    {
+      "offset": 10284,
+      "remove": {
+        "bytes": 21,
+        "sha256": "fb70ef12003771284bd2b82bb4d366640d35dbf39e3aeb554086908cec84e1ba"
+      },
+      "insert": null
+    },
+    {
+      "offset": 10482,
+      "remove": {
+        "bytes": 101,
+        "sha256": "74d57c956c2c01e1702b580574a8e27b82bbe10e35a1adb3250c8e4a4a3e075b"
+      },
+      "insert": {
+        "bytes": 958,
+        "sha256": "189fecb467833604a2bf8b5dad30f9b8e785f6fb774fb31630062776e70331a3"
+      }
+    }
+  ],
+  "derived": {
+    "bytes": 3338693,
+    "sha256": "e066c8666a47c93686907e351326aa0802e65d9128c07780e867e21498529fa9"
+  }
+}

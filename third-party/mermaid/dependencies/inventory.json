@@ -1,0 +1,1623 @@
+{
+  "mermaid": {
+    "bundle": "package/dist/mermaid.min.js",
+    "integrity": "sha512-gmIhmkmD/3DL5lErDV71E/cFUkEbBW4VTFpsJH1HSYjeBICRKOoc4AZem+RNz/FhhCXKBMZiD75bIfBlb2A4yA==",
+    "license": {
+      "file": "licenses/mermaid.txt",
+      "origin": "https://github.com/mermaid-js/mermaid/blob/49c1a1c7d1faa995b07cc7224543bd0d9a7a9e70/LICENSE",
+      "sha256": "ec9fb67dcb25eccc416ed56e1aab819222c805a2a4bfe4cb19e7556bf2ffde80"
+    },
+    "lock": {
+      "sha256": "f3601ef7a500577dbaed9b60352fb6d620a43fbd214d00d44039310d66c22af4",
+      "url": "https://github.com/mermaid-js/mermaid/blob/49c1a1c7d1faa995b07cc7224543bd0d9a7a9e70/pnpm-lock.yaml"
+    },
+    "sha256": "8d607d7ef1d077a8aa202e18e62212bfa992c68bfeabc5cf45d51a128fe6675d",
+    "sourceCommit": "49c1a1c7d1faa995b07cc7224543bd0d9a7a9e70",
+    "tarball": "https://registry.npmjs.org/mermaid/-/mermaid-10.9.8.tgz",
+    "version": "10.9.8"
+  },
+  "packages": {
+    "@braintree/sanitize-url@6.0.4": {
+      "integrity": "sha512-s3jaWicZd0pkP0jf5ysyHUI/RE7MHos6qlToFcGWXVp+ykHOy77OUMrfbgJ9it2C5bow7OIQwYYaHjk9XlBQ2A==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/braintree-sanitize-url-6.0.4.txt",
+        "origin": "npm-tarball",
+        "sha256": "0984740e0c3d725c8044dec7edcefe1dbce180ef5a7bc710c251e19607000158",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/@braintree/sanitize-url/-/sanitize-url-6.0.4.tgz"
+    },
+    "argparse@2.0.1": {
+      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==",
+      "licenseField": "Python-2.0",
+      "notice": {
+        "file": "licenses/argparse-2.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "de4d1f2d2ad5ad0cfd1657a106476b31cb5db5ef9d1ff842b237c0c81f0c8a23",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz"
+    },
+    "character-entities@2.0.2": {
+      "integrity": "sha512-shx7oQ0Awen/BRIdkjkvz54PnEEI/EjwXDSIZp86/KKdbafHh1Df/RYGBhn4hbe2+uKC9FnT5UCEdyPz3ai9hQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/character-entities-2.0.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz"
+    },
+    "commander@7.2.0": {
+      "integrity": "sha512-QrWXB+ZQSVPmIWIhtEO9H+gwHaMGYiF5ChvoJ+K9ZGHG/sVsa6yiesAD1GC/x46sET00Xlwo1u49RVVVzvcSkw==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/commander-7.2.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/commander/-/commander-7.2.0.tgz"
+    },
+    "commander@8.3.0": {
+      "integrity": "sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/commander-7.2.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/commander/-/commander-8.3.0.tgz"
+    },
+    "cose-base@1.0.3": {
+      "dependencies": [
+        "layout-base@1.0.2"
+      ],
+      "integrity": "sha512-s9whTXInMSgAp/NVXVNuVxVKzGH2qck3aQlVHxDCdAEPgtMKwc4Wq6/QKhgdEdgbLSi9rBTAcPoRa6JpiG4ksg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/cose-base-1.0.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "5fb3cf4a14c3c5af6e473a192df8bca10c77754e3a0c6492c79fb92a76a5478a",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/cose-base/-/cose-base-1.0.3.tgz"
+    },
+    "cytoscape-cose-bilkent@4.1.0": {
+      "dependencies": [
+        "cose-base@1.0.3",
+        "cytoscape@3.28.1"
+      ],
+      "integrity": "sha512-wgQlVIUJF13Quxiv5e1gstZ08rnZj2XaLHGoFMYXz7SkNfCDOOteKBE6SYRfA9WxxI/iBc3ajfDoc6hb/MRAHQ==",
+      "licenseField": "MIT",
+      "lockKeys": [
+        "cytoscape-cose-bilkent@4.1.0(cytoscape@3.28.1)"
+      ],
+      "notice": {
+        "file": "licenses/cytoscape-cose-bilkent-4.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "440fc58a56a12814e417d2b341da89b050da052dc75bdb235607d37ec5fe74ef",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/cytoscape-cose-bilkent/-/cytoscape-cose-bilkent-4.1.0.tgz"
+    },
+    "cytoscape@3.28.1": {
+      "dependencies": [
+        "heap@0.2.7",
+        "lodash@4.18.1"
+      ],
+      "integrity": "sha512-xyItz4O/4zp9/239wCcH8ZcFuuZooEeF8KHRmzjDfGdXsj3OG9MFSMA0pJE0uX3uCN/ygof6hHf4L7lst+JaDg==",
+      "licenseField": "MIT",
+      "lockKeys": [
+        "cytoscape@3.28.1(patch_hash=claipxynndhyqyu2csninuoh5e)"
+      ],
+      "notice": {
+        "file": "licenses/cytoscape-3.28.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "ac2a446d6e1b489d9568def4ba7790ab81f5023ebba335d49a77dbff1960232e",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/cytoscape/-/cytoscape-3.28.1.tgz",
+      "upstreamPatch": "https://github.com/mermaid-js/mermaid/blob/49c1a1c7d1faa995b07cc7224543bd0d9a7a9e70/patches/cytoscape@3.28.1.patch"
+    },
+    "d3-array@2.12.1": {
+      "dependencies": [
+        "internmap@1.0.1"
+      ],
+      "integrity": "sha512-B0ErZK/66mHtEsR1TkPEEkwdy+WDesimkM5gpZr5Dsg54BiTA5RXtYW5qTLIAcekaS9xfZrzBLF/OAkB3Qn1YQ==",
+      "licenseField": "BSD-3-Clause",
+      "notice": {
+        "file": "licenses/d3-array-2.12.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "0747bebeb06b10954913149be9b9a8bdf6fad3e6fdcbd9f9524e7a94c13d2cea",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-array/-/d3-array-2.12.1.tgz"
+    },
+    "d3-array@3.2.4": {
+      "dependencies": [
+        "internmap@2.0.3"
+      ],
+      "integrity": "sha512-tdQAmyA18i4J7wprpYq8ClcxZy3SC31QMeByyCFyRt7BVHdREQZ5lpzoe5mFEYZUWe+oq8HBvk9JjpibyEV4Jg==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-array-3.2.4.txt",
+        "origin": "npm-tarball",
+        "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz"
+    },
+    "d3-axis@3.0.0": {
+      "integrity": "sha512-IH5tgjV4jE/GhHkRV0HiVYPDtvfjHQlQfJHs0usq7M30XcSBvOotpmH1IgkcXsO/5gEQZD43B//fc7SRT5S+xw==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-axis/-/d3-axis-3.0.0.tgz"
+    },
+    "d3-brush@3.0.0": {
+      "dependencies": [
+        "d3-dispatch@3.0.1",
+        "d3-drag@3.0.0",
+        "d3-interpolate@3.0.1",
+        "d3-selection@3.0.0",
+        "d3-transition@3.0.1"
+      ],
+      "integrity": "sha512-ALnjWlVYkXsVIGlOsuWH1+3udkYFI48Ljihfnh8FZPF2QS9o+PzGLBslO0PjzVoHLZ2KCVgAM8NVkXPJB2aNnQ==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-brush/-/d3-brush-3.0.0.tgz"
+    },
+    "d3-chord@3.0.1": {
+      "dependencies": [
+        "d3-path@3.1.0"
+      ],
+      "integrity": "sha512-VE5S6TNa+j8msksl7HwjxMHDM2yNK3XCkusIlpX5kwauBfXuyLAtNg9jCp/iHH61tgI4sb6R/EIMWCqEIdjT/g==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-chord/-/d3-chord-3.0.1.tgz"
+    },
+    "d3-color@3.1.0": {
+      "integrity": "sha512-zg/chbXyeBtMQ1LbD/WSoW2DpC3I0mpmPdW+ynRTj/x2DAWYrIY7qeZIHidozwV24m4iavr15lNwIwLxRmOxhA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-color-3.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz"
+    },
+    "d3-contour@4.0.2": {
+      "dependencies": [
+        "d3-array@3.2.4"
+      ],
+      "integrity": "sha512-4EzFTRIikzs47RGmdxbeUvLWtGedDUNkTcmzoeyg4sP/dvCexO47AaQL7VKy/gul85TOxw+IBgA8US2xwbToNA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-contour-4.0.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "e51cba0e4fa1d8c078e15319868f2b90188f413f9ce9dac1043b62db32901e93",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-contour/-/d3-contour-4.0.2.tgz"
+    },
+    "d3-delaunay@6.0.4": {
+      "dependencies": [
+        "delaunator@5.0.1"
+      ],
+      "integrity": "sha512-mdjtIZ1XLAM8bm/hx3WwjfHt6Sggek7qH043O8KEjDXN40xi3vx/6pYSVTwLjEgiXQTbvaouWKynLBiUZ6SK6A==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-delaunay-6.0.4.txt",
+        "origin": "npm-tarball",
+        "sha256": "582c3022bd01942336095f92b58a90b1be624dc547d987555c6c956512dd24c1",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-delaunay/-/d3-delaunay-6.0.4.tgz"
+    },
+    "d3-dispatch@3.0.1": {
+      "integrity": "sha512-rzUyPU/S7rwUflMyLc1ETDeBj0NRuHKKAcvukozwhshr6g6c5d8zh4c2gQjY2bZ0dXeGLWc1PF174P2tVvKhfg==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-dispatch/-/d3-dispatch-3.0.1.tgz"
+    },
+    "d3-drag@3.0.0": {
+      "dependencies": [
+        "d3-dispatch@3.0.1",
+        "d3-selection@3.0.0"
+      ],
+      "integrity": "sha512-pWbUJLdETVA8lQNJecMxoXfH6x+mO2UQo8rSmZ+QqxcbyA3hfeprFgIT//HW2nlHChWeIIMwS2Fq+gEARkhTkg==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-drag/-/d3-drag-3.0.0.tgz"
+    },
+    "d3-dsv@3.0.1": {
+      "dependencies": [
+        "commander@7.2.0",
+        "iconv-lite@0.6.3",
+        "rw@1.3.3"
+      ],
+      "integrity": "sha512-UG6OvdI5afDIFP9w4G0mNq50dSOsXHJaRE8arAS5o9ApWnIElp8GZw1Dun8vP8OyHOZ/QJUKUJwxiiCCnUwm+Q==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-dsv-3.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "7842a82012622e5a37bfe4f6c1b67cd3bae6350716b5bf87f36cea0bdc1319dc",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-dsv/-/d3-dsv-3.0.1.tgz"
+    },
+    "d3-ease@3.0.1": {
+      "integrity": "sha512-wR/XK3D3XcLIZwpbvQwQ5fK+8Ykds1ip7A2Txe0yxncXSdq1L9skcG7blcedkOX+ZcgxGAmLX1FrRGbADwzi0w==",
+      "licenseField": "BSD-3-Clause",
+      "notice": {
+        "file": "licenses/d3-ease-3.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "b989d9085148d21ff64a75e14462aefa06b2589a55553b07b1460c70081c7d08",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-ease/-/d3-ease-3.0.1.tgz"
+    },
+    "d3-fetch@3.0.1": {
+      "dependencies": [
+        "d3-dsv@3.0.1"
+      ],
+      "integrity": "sha512-kpkQIM20n3oLVBKGg6oHrUchHM3xODkTzjMoj7aWQFq5QEM+R6E4WkzT5+tojDY7yjez8KgCBRoj4aEr99Fdqw==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-fetch-3.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "ffdc17dc9040006bddeb891c95bfbb492e86d6bc64a4a4233666febab1be35e0",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-fetch/-/d3-fetch-3.0.1.tgz"
+    },
+    "d3-force@3.0.0": {
+      "dependencies": [
+        "d3-dispatch@3.0.1",
+        "d3-quadtree@3.0.1",
+        "d3-timer@3.0.1"
+      ],
+      "integrity": "sha512-zxV/SsA+U4yte8051P4ECydjD/S+qeYtnaIyAs9tgHCqfguma/aAQDjo85A9Z6EKhBirHRJHXIgJUlffT4wdLg==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-force/-/d3-force-3.0.0.tgz"
+    },
+    "d3-format@3.1.0": {
+      "integrity": "sha512-YyUI6AEuY/Wpt8KWLgZHsIU86atmikuoOmCfommt0LYHiQSPjvX2AcFc38PX0CBpr2RCyZhjex+NS/LPOv6YqA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-format/-/d3-format-3.1.0.tgz"
+    },
+    "d3-geo@3.1.0": {
+      "dependencies": [
+        "d3-array@3.2.4"
+      ],
+      "integrity": "sha512-JEo5HxXDdDYXCaWdwLRt79y7giK8SbhZJbFWXqbRTolCHFI5jRqteLzCsq51NKbUoX0PjBVSohxrx+NoOUujYA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-geo-3.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "c53822a70309da589d4a7821c3a0dfc9449bbb4429cecaa295e0cb0461b950c9",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-geo/-/d3-geo-3.1.0.tgz"
+    },
+    "d3-hierarchy@3.1.2": {
+      "integrity": "sha512-FX/9frcub54beBdugHjDCdikxThEqjnR93Qt7PvQTOHxyiNCAlvMrHhclk3cD5VeAaq9fxmfRp+CnWw9rEMBuA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-hierarchy/-/d3-hierarchy-3.1.2.tgz"
+    },
+    "d3-interpolate@3.0.1": {
+      "dependencies": [
+        "d3-color@3.1.0"
+      ],
+      "integrity": "sha512-3bYs1rOD33uo8aqJfKP3JWPAibgw8Zm2+L9vBKEHJ2Rg+viTR7o5Mmv5mZcieN+FRYaAOWX5SJATX6k1PWz72g==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz"
+    },
+    "d3-path@1.0.9": {
+      "integrity": "sha512-VLaYcn81dtHVTjEHd8B+pbe9yHWpXKZUC87PzoFmsFrJqgFwDe/qxfp5MlfsfM1V5E/iVt0MmEbWQ7FVIXh/bg==",
+      "licenseField": "BSD-3-Clause",
+      "notice": {
+        "file": "licenses/d3-path-1.0.9.txt",
+        "origin": "npm-tarball",
+        "sha256": "b8265327ab678f554800e71188b1cc6b1ff57522e292d2b1c0be66f27cf328b6",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-path/-/d3-path-1.0.9.tgz"
+    },
+    "d3-path@3.1.0": {
+      "integrity": "sha512-p3KP5HCf/bvjBSSKuXid6Zqijx7wIfNW+J/maPs+iwR35at5JCbLUT0LzF1cnjbCHWhqzQTIN2Jpe8pRebIEFQ==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-path-3.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "a09b0d6d76e768fca2085fad05743ee81ddd11946bcda160a3cf5e1081a479aa",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz"
+    },
+    "d3-polygon@3.0.1": {
+      "integrity": "sha512-3vbA7vXYwfe1SYhED++fPUQlWSYTTGmFmQiany/gdbiWgU/iEyQzyymwL9SkJjFFuCS4902BSzewVGsHHmHtXg==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-polygon/-/d3-polygon-3.0.1.tgz"
+    },
+    "d3-quadtree@3.0.1": {
+      "integrity": "sha512-04xDrxQTDTCFwP5H6hRhsRcb9xxv2RzkcsygFzmkSIOJy3PeRJP7sNk3VRIbKXcog561P9oU0/rVH6vDROAgUw==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-quadtree/-/d3-quadtree-3.0.1.tgz"
+    },
+    "d3-random@3.0.1": {
+      "integrity": "sha512-FXMe9GfxTxqd5D6jFsQ+DJ8BJS4E/fT5mqqdjovykEB2oFbTMDVdg1MGFxfQW+FBOGoB++k8swBrgwSHT1cUXQ==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-random/-/d3-random-3.0.1.tgz"
+    },
+    "d3-sankey@0.12.3": {
+      "dependencies": [
+        "d3-array@2.12.1",
+        "d3-shape@1.3.7"
+      ],
+      "integrity": "sha512-nQhsBRmM19Ax5xEIPLMY9ZmJ/cDvd1BG3UVvt5h3WRxKg5zGRbvnteTyWAbzeSvlh3tW7ZEmq4VwR5mB3tutmQ==",
+      "licenseField": "BSD-3-Clause",
+      "notice": {
+        "file": "licenses/d3-sankey-0.12.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "2bf785e778d67a4f5266cffcd4f2cc5bb98cde73791666e7efeb8002ba32dfa5",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/d3-sankey/-/d3-sankey-0.12.3.tgz"
+    },
+    "d3-scale-chromatic@3.0.0": {
+      "dependencies": [
+        "d3-color@3.1.0",
+        "d3-interpolate@3.0.1"
+      ],
+      "integrity": "sha512-Lx9thtxAKrO2Pq6OO2Ua474opeziKr279P/TKZsMAhYyNDD3EnCffdbgeSYN5O7m2ByQsxtuP2CSDczNUIZ22g==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-scale-chromatic-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "dadb5ea138eef5ab133854c3d26bd0a158f649d0bd433b3eebe177f6d981730e",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-scale-chromatic/-/d3-scale-chromatic-3.0.0.tgz"
+    },
+    "d3-scale@4.0.2": {
+      "dependencies": [
+        "d3-array@3.2.4",
+        "d3-format@3.1.0",
+        "d3-interpolate@3.0.1",
+        "d3-time-format@4.1.0",
+        "d3-time@3.1.0"
+      ],
+      "integrity": "sha512-GZW464g1SH7ag3Y7hXjf8RoUuAFIqklOAq3MRl4OaWabTFJY9PN/E1YklhXLh+OQ3fM9yS2nOkCoS+WLZ6kvxQ==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz"
+    },
+    "d3-selection@3.0.0": {
+      "integrity": "sha512-fmTRWbNMmsmWq6xJV8D19U/gw/bwrHfNXxrIN+HfZgnzqTHp9jOmKMhsTUjXOJnZOdZY9Q28y4yebKzqDKlxlQ==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-selection/-/d3-selection-3.0.0.tgz"
+    },
+    "d3-shape@1.3.7": {
+      "dependencies": [
+        "d3-path@1.0.9"
+      ],
+      "integrity": "sha512-EUkvKjqPFUAZyOlhY5gzCxCeI0Aep04LwIRpsZ/mLFelJiUfnK56jo5JMDSE7yyP2kLSb6LtF+S5chMk7uqPqw==",
+      "licenseField": "BSD-3-Clause",
+      "notice": {
+        "file": "licenses/d3-shape-1.3.7.txt",
+        "origin": "npm-tarball",
+        "sha256": "7eea8533ea92bd8c32a901e89ecb0305890905bb12711449565ddff96891146d",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-shape/-/d3-shape-1.3.7.tgz"
+    },
+    "d3-shape@3.2.0": {
+      "dependencies": [
+        "d3-path@3.1.0"
+      ],
+      "integrity": "sha512-SaLBuwGm3MOViRq2ABk3eLoxwZELpH6zhl3FbAoJ7Vm1gofKx6El1Ib5z23NUEhF9AsGl7y+dzLe5Cw2AArGTA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-color-3.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz"
+    },
+    "d3-time-format@4.1.0": {
+      "dependencies": [
+        "d3-time@3.1.0"
+      ],
+      "integrity": "sha512-dJxPBlzC7NugB2PDLwo9Q8JiTR3M3e4/XANkreKSUxF8vvXKqm1Yfq4Q5dl8budlunRVlUUaDUgFt7eA8D6NLg==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz"
+    },
+    "d3-time@3.1.0": {
+      "dependencies": [
+        "d3-array@3.2.4"
+      ],
+      "integrity": "sha512-VqKjzBLejbSMT4IgbmVgDjpkYrNWUYJnbCGo874u7MMKIWsILRX+OpX/gTk8MqjpT1A/c6HY2dCA77ZN0lkQ2Q==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-color-3.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz"
+    },
+    "d3-timer@3.0.1": {
+      "integrity": "sha512-ndfJ/JxxMd3nw31uyKoY2naivF+r29V+Lc0svZxe1JvvIRmi8hUsrMvdOwgS1o6uBHmiz91geQ0ylPP0aj1VUA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-timer/-/d3-timer-3.0.1.tgz"
+    },
+    "d3-transition@3.0.1": {
+      "dependencies": [
+        "d3-color@3.1.0",
+        "d3-dispatch@3.0.1",
+        "d3-ease@3.0.1",
+        "d3-interpolate@3.0.1",
+        "d3-selection@3.0.0",
+        "d3-timer@3.0.1"
+      ],
+      "integrity": "sha512-ApKvfjsSR6tg06xrL434C0WydLr7JewBB3V+/39RMHsaXTOG0zmt/OAXeng5M5LBm0ojmxJrpomQVZ1aPvBL4w==",
+      "licenseField": "ISC",
+      "lockKeys": [
+        "d3-transition@3.0.1(d3-selection@3.0.0)"
+      ],
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-transition/-/d3-transition-3.0.1.tgz"
+    },
+    "d3-zoom@3.0.0": {
+      "dependencies": [
+        "d3-dispatch@3.0.1",
+        "d3-drag@3.0.0",
+        "d3-interpolate@3.0.1",
+        "d3-selection@3.0.0",
+        "d3-transition@3.0.1"
+      ],
+      "integrity": "sha512-b8AmV3kfQaqWAuacbPuNbL6vahnOJflOhexLzMMNLga62+/nh0JzvJ0aO/5a5MVgUFGS7Hu1P9P03o3fJkDCyw==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-axis-3.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/d3-zoom/-/d3-zoom-3.0.0.tgz"
+    },
+    "d3@7.8.5": {
+      "dependencies": [
+        "d3-array@3.2.4",
+        "d3-axis@3.0.0",
+        "d3-brush@3.0.0",
+        "d3-chord@3.0.1",
+        "d3-color@3.1.0",
+        "d3-contour@4.0.2",
+        "d3-delaunay@6.0.4",
+        "d3-dispatch@3.0.1",
+        "d3-drag@3.0.0",
+        "d3-dsv@3.0.1",
+        "d3-ease@3.0.1",
+        "d3-fetch@3.0.1",
+        "d3-force@3.0.0",
+        "d3-format@3.1.0",
+        "d3-geo@3.1.0",
+        "d3-hierarchy@3.1.2",
+        "d3-interpolate@3.0.1",
+        "d3-path@3.1.0",
+        "d3-polygon@3.0.1",
+        "d3-quadtree@3.0.1",
+        "d3-random@3.0.1",
+        "d3-scale-chromatic@3.0.0",
+        "d3-scale@4.0.2",
+        "d3-selection@3.0.0",
+        "d3-shape@3.2.0",
+        "d3-time-format@4.1.0",
+        "d3-time@3.1.0",
+        "d3-timer@3.0.1",
+        "d3-transition@3.0.1",
+        "d3-zoom@3.0.0"
+      ],
+      "integrity": "sha512-JgoahDG51ncUfJu6wX/1vWQEqOflgXyl4MaHqlcSruTez7yhaRKR9i8VjjcQGeS2en/jnFivXuaIMnseMMt0XA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-array-3.2.4.txt",
+        "origin": "npm-tarball",
+        "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/d3/-/d3-7.8.5.tgz"
+    },
+    "d3@7.9.0": {
+      "dependencies": [
+        "d3-array@3.2.4",
+        "d3-axis@3.0.0",
+        "d3-brush@3.0.0",
+        "d3-chord@3.0.1",
+        "d3-color@3.1.0",
+        "d3-contour@4.0.2",
+        "d3-delaunay@6.0.4",
+        "d3-dispatch@3.0.1",
+        "d3-drag@3.0.0",
+        "d3-dsv@3.0.1",
+        "d3-ease@3.0.1",
+        "d3-fetch@3.0.1",
+        "d3-force@3.0.0",
+        "d3-format@3.1.0",
+        "d3-geo@3.1.0",
+        "d3-hierarchy@3.1.2",
+        "d3-interpolate@3.0.1",
+        "d3-path@3.1.0",
+        "d3-polygon@3.0.1",
+        "d3-quadtree@3.0.1",
+        "d3-random@3.0.1",
+        "d3-scale-chromatic@3.0.0",
+        "d3-scale@4.0.2",
+        "d3-selection@3.0.0",
+        "d3-shape@3.2.0",
+        "d3-time-format@4.1.0",
+        "d3-time@3.1.0",
+        "d3-timer@3.0.1",
+        "d3-transition@3.0.1",
+        "d3-zoom@3.0.0"
+      ],
+      "integrity": "sha512-e1U46jVP+w7Iut8Jt8ri1YsPOvFpg46k+K8TpCb0P+zjCkjkPnV7WzfDJzMHy1LnA+wj5pLT1wjO901gLXeEhA==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/d3-array-3.2.4.txt",
+        "origin": "npm-tarball",
+        "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/d3/-/d3-7.9.0.tgz"
+    },
+    "dagre-d3-es@7.0.13": {
+      "dependencies": [
+        "d3@7.9.0",
+        "lodash-es@4.18.1"
+      ],
+      "integrity": "sha512-efEhnxpSuwpYOKRm/L5KbqoZmNNukHa/Flty4Wp62JRvgH2ojwVgPgdYyr4twpieZnyRDdIH7PY2mopX26+j2Q==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/dagre-d3-es-7.0.13.txt",
+        "origin": "npm-tarball",
+        "sha256": "d01eb84ccce437dbf5fd40853bceea0f287930920acea066597a4a25ead63858",
+        "source": "package/LICENSE.md"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/dagre-d3-es/-/dagre-d3-es-7.0.13.tgz"
+    },
+    "dayjs@1.11.10": {
+      "integrity": "sha512-vjAczensTgRcqDERK0SR2XMwsF/tSvnvlv6VcF2GIhg6Sx4yOIt/irsr1RDJsKiIyBzJDpCoXiWWq28MqH2cnQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/dayjs-1.11.10.txt",
+        "origin": "npm-tarball",
+        "sha256": "5faab7526d055651be3aab769d58897be6bd91f3d39d137f25f12dba1b31d5dc",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/dayjs/-/dayjs-1.11.10.tgz"
+    },
+    "debug@4.3.4": {
+      "dependencies": [
+        "ms@2.1.2",
+        "supports-color@8.1.1"
+      ],
+      "integrity": "sha512-PRWFHuSU3eDtQJPvnNY7Jcket1j0t5OuOsFzPPzsekD52Zl8qUfFIPEiswXqIvHWGVHOgX+7G/vCNNhehwxfkQ==",
+      "licenseField": "MIT",
+      "lockKeys": [
+        "debug@4.3.4(supports-color@8.1.1)"
+      ],
+      "notice": {
+        "file": "licenses/debug-4.3.4.txt",
+        "origin": "npm-tarball",
+        "sha256": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/debug/-/debug-4.3.4.tgz"
+    },
+    "decode-named-character-reference@1.0.2": {
+      "dependencies": [
+        "character-entities@2.0.2"
+      ],
+      "integrity": "sha512-O8x12RzrUF8xyVcY0KJowWsmaJxQbmy0/EtnNtHRpsOcT7dFk5W598coHqBVpmWo1oQQfsCqfCmkZN5DJrZVdg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/decode-named-character-reference-1.0.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "807a88522a850092aece49486207c17c313c4d5708ac276524840fe1caa0b0fa",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.0.2.tgz"
+    },
+    "delaunator@5.0.1": {
+      "dependencies": [
+        "robust-predicates@3.0.2"
+      ],
+      "integrity": "sha512-8nvh+XBe96aCESrGOqMp/84b13H9cdKbG5P2ejQCh4d4sK9RL4371qou9drQjMhvnPmhWl5hnmqbEE0fXr9Xnw==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/delaunator-5.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "b8878372a0d7d1c303f48659ddbd6881807cd2196e4af2f548d8da0c0f7c4d71",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/delaunator/-/delaunator-5.0.1.tgz"
+    },
+    "dequal@2.0.3": {
+      "integrity": "sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/dequal-2.0.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz"
+    },
+    "diff@5.1.0": {
+      "integrity": "sha512-D+mk+qE8VC/PAUrlAU34N+VfXev0ghe5ywmpqrawphmVZc1bEfn56uo9qpyGp1p4xpzOHkSW4ztBd6L7Xx4ACw==",
+      "licenseField": "BSD-3-Clause",
+      "notice": {
+        "file": "licenses/diff-5.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "152f0fb43e953fcf5c56c5bfa4c834bb96b1603e4026319c613dd3e734f305cf",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/diff/-/diff-5.1.0.tgz"
+    },
+    "dompurify@3.4.2": {
+      "integrity": "sha512-lHeS9SA/IKeIFFyYciHBr2n0v1VMPlSj843HdLOwjb2OxNwdq9Xykxqhk+FE42MzAdHvInbAolSE4mhahPpjXA==",
+      "licenseField": "(MPL-2.0 OR Apache-2.0)",
+      "notice": {
+        "file": "licenses/dompurify-3.4.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "968bdd5b053aa290a16cd073416c5ae4a8daa51076e43f2df423b9c4e2ccda0a",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/dompurify/-/dompurify-3.4.2.tgz"
+    },
+    "elkjs@0.9.2": {
+      "integrity": "sha512-2Y/RaA1pdgSHpY0YG4TYuYCD2wh97CRvu22eLG3Kz0pgQ/6KbIFTxsTnDc4MH/6hFlg2L/9qXrDMG0nMjP63iw==",
+      "licenseField": "EPL-2.0",
+      "notice": {
+        "file": "licenses/elkjs-0.9.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "89591d4578fb1ebd91501312a3d25f021bd865a2e436641c1cf7b1bc7e3c1617",
+        "source": "package/LICENSE.md"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/elkjs/-/elkjs-0.9.2.tgz"
+    },
+    "has-flag@4.0.0": {
+      "integrity": "sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/has-flag-4.0.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz"
+    },
+    "heap@0.2.7": {
+      "integrity": "sha512-2bsegYkkHO+h/9MGbn6KWcE45cHZgPANo5LXF7EvWdT0yT2EguSVO1nDgU5c8+ZOPwp2vMNa7YFsJhVcDR9Sdg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/heap-0.2.7.txt",
+        "origin": "npm-tarball",
+        "sha256": "e78f28382ac236a42dcbc16caaaaf2e76da55ddc67053a8bcb3aabdfc72df9cc",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/heap/-/heap-0.2.7.tgz"
+    },
+    "iconv-lite@0.6.3": {
+      "dependencies": [
+        "safer-buffer@2.1.2"
+      ],
+      "integrity": "sha512-4fCk79wshMdzMp2rH06qWrJE4iolqLhCUH+OiuIgU++RB0+94NlDL81atO7GX55uUKueo0txHNtvEyI6D7WdMw==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/iconv-lite-0.6.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "ac779f7314c74f232ef847ea86e714abe25cf6eeb5cc97b69451b74e2af6492d",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz"
+    },
+    "internmap@1.0.1": {
+      "integrity": "sha512-lDB5YccMydFBtasVtxnZ3MRBHuaoE8GKsppq+EchKL2U4nK/DmEpPHNH8MZe5HkMtpSiTSOZwfN0tzYjO/lJEw==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/internmap-1.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/internmap/-/internmap-1.0.1.tgz"
+    },
+    "internmap@2.0.3": {
+      "integrity": "sha512-5Hh7Y1wQbvY5ooGgPbDaL5iYLAPzMTUrjMulskHLH6wnv/A+1q5rgEaiuqEjB+oxGXIVZs1FF+R/KPN3ZSQYYg==",
+      "licenseField": "ISC",
+      "notice": {
+        "file": "licenses/internmap-1.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz"
+    },
+    "js-yaml@4.1.0": {
+      "dependencies": [
+        "argparse@2.0.1"
+      ],
+      "integrity": "sha512-wpxZs9NoxZaJESJGIZTyDEaYpl0FKSA+FB9aJiyemKhMwkxQg63h4T1KJgUGHpTqPDNRcmmYLugrRjJlBtWvRA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/js-yaml-4.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550",
+        "source": "package/LICENSE"
+      },
+      "role": "import",
+      "tarball": "https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.0.tgz"
+    },
+    "katex@0.16.45": {
+      "dependencies": [
+        "commander@8.3.0"
+      ],
+      "integrity": "sha512-pQpZbdBu7wCTmQUh7ufPmLr0pFoObnGUoL/yhtwJDgmmQpbkg/0HSVti25Fu4rmd1oCR6NGWe9vqTWuWv3GcNA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/katex-0.16.45.txt",
+        "origin": "npm-tarball",
+        "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/katex/-/katex-0.16.45.tgz"
+    },
+    "khroma@2.1.0": {
+      "integrity": "sha512-Ls993zuzfayK269Svk9hzpeGUKob/sIgZzyHYdjQoAdQetRKpOLj+k/QQQ/6Qi0Yz65mlROrfd+Ev+1+7dz9Kw==",
+      "licenseField": null,
+      "licenseFromFile": "MIT",
+      "notice": {
+        "file": "licenses/khroma-2.1.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "66b333b0f66759a0b710459e03f7029abe17f4358114a128d2c972e642961b49",
+        "source": "package/license"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/khroma/-/khroma-2.1.0.tgz"
+    },
+    "kleur@4.1.5": {
+      "integrity": "sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/dequal-2.0.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/kleur/-/kleur-4.1.5.tgz"
+    },
+    "layout-base@1.0.2": {
+      "integrity": "sha512-8h2oVEZNktL4BH2JCOI90iD1yXwL6iNW7KcCKT2QZgQJR2vbqDsldCTPRU9NifTCqHZci57XvQQ15YTu+sTYPg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/layout-base-1.0.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "eabb762d8a95109a39c9be3247325529a5239a7aca327d909c3ccdc41f3a06bf",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/layout-base/-/layout-base-1.0.2.tgz"
+    },
+    "lodash-es@4.18.1": {
+      "integrity": "sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/lodash-es-4.18.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz"
+    },
+    "lodash@4.18.1": {
+      "integrity": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/lodash-es-4.18.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz"
+    },
+    "mdast-util-from-markdown@1.3.1": {
+      "dependencies": [
+        "decode-named-character-reference@1.0.2",
+        "mdast-util-to-string@3.2.0",
+        "micromark-util-decode-numeric-character-reference@1.1.0",
+        "micromark-util-decode-string@1.1.0",
+        "micromark-util-normalize-identifier@1.1.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0",
+        "micromark@3.2.0",
+        "unist-util-stringify-position@3.0.3",
+        "uvu@0.5.6"
+      ],
+      "integrity": "sha512-4xTO/M8c82qBcnQc1tgpNtubGUW/Y1tBQ1B0i5CtSoelOLKFYlElIr3bvgREYYO5iRqbMY1YuqZng0GVOI8Qww==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "package/license"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-1.3.1.tgz"
+    },
+    "mdast-util-to-string@3.2.0": {
+      "integrity": "sha512-V4Zn/ncyN1QNSqSBxTrMOLpjr+IKdHl2v3KVLoWmDPscP4r9GcCi71gjgvUV1SFSKh92AjAG4peFuBl2/YgCJg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/character-entities-2.0.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-3.2.0.tgz"
+    },
+    "micromark-core-commonmark@1.1.0": {
+      "dependencies": [
+        "decode-named-character-reference@1.0.2",
+        "micromark-factory-destination@1.1.0",
+        "micromark-factory-label@1.1.0",
+        "micromark-factory-space@1.1.0",
+        "micromark-factory-title@1.1.0",
+        "micromark-factory-whitespace@1.1.0",
+        "micromark-util-character@1.2.0",
+        "micromark-util-chunked@1.1.0",
+        "micromark-util-classify-character@1.1.0",
+        "micromark-util-html-tag-name@1.2.0",
+        "micromark-util-normalize-identifier@1.1.0",
+        "micromark-util-resolve-all@1.1.0",
+        "micromark-util-subtokenize@1.1.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0",
+        "uvu@0.5.6"
+      ],
+      "integrity": "sha512-BgHO1aRbolh2hcrzL2d1La37V0Aoz73ymF8rAcKnohLy93titmv62E0gP8Hrx9PKcKrqCZ1BbLGbP3bEhoXYlw==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-core-commonmark/readme.md",
+        "sourceReadmeSHA256": "2626a181892306435797475b4eab694c76394d723c7ee6629f8a234ccc3eb84a"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-1.1.0.tgz"
+    },
+    "micromark-factory-destination@1.1.0": {
+      "dependencies": [
+        "micromark-util-character@1.2.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-XaNDROBgx9SgSChd69pjiGKbV+nfHGDPVYFs5dOoDd7ZnMAE+Cuu91BCpsY8RT2NP9vo/B8pds2VQNCLiu0zhg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-destination/readme.md",
+        "sourceReadmeSHA256": "219a850056dc60e670a3047bbc69fdf55b7ea5b40177cdd70758565359612dd9"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-1.1.0.tgz"
+    },
+    "micromark-factory-label@1.1.0": {
+      "dependencies": [
+        "micromark-util-character@1.2.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0",
+        "uvu@0.5.6"
+      ],
+      "integrity": "sha512-OLtyez4vZo/1NjxGhcpDSbHQ+m0IIGnT8BoPamh+7jVlzLJBH98zzuCoUeMxvM6WsNeh8wx8cKvqLiPHEACn0w==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-label/readme.md",
+        "sourceReadmeSHA256": "5aaf8c3f0354468e8967db25fb393c4a17258c2da31694814afd74268ed9c2ac"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-1.1.0.tgz"
+    },
+    "micromark-factory-space@1.1.0": {
+      "dependencies": [
+        "micromark-util-character@1.2.0",
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-cRzEj7c0OL4Mw2v6nwzttyOZe8XY/Z8G0rzmWQZTBi/jjwyw/U4uqKtUORXQrR5bAZZnbTI/feRV/R7hc4jQYQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-space/readme.md",
+        "sourceReadmeSHA256": "1b925cba32dcc8e36624711ef96a3ee91392de241ee8933c45a4be55233f1b90"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-1.1.0.tgz"
+    },
+    "micromark-factory-title@1.1.0": {
+      "dependencies": [
+        "micromark-factory-space@1.1.0",
+        "micromark-util-character@1.2.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-J7n9R3vMmgjDOCY8NPw55jiyaQnH5kBdV2/UXCtZIpnHH3P6nHUKaH7XXEYuWwx/xUJcawa8plLBEjMPU24HzQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-title/readme.md",
+        "sourceReadmeSHA256": "361fbd2424f310b9c57849d3efb72498815cbedae806b2ff46dcd5c49db89a9a"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-1.1.0.tgz"
+    },
+    "micromark-factory-whitespace@1.1.0": {
+      "dependencies": [
+        "micromark-factory-space@1.1.0",
+        "micromark-util-character@1.2.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-v2WlmiymVSp5oMg+1Q0N1Lxmt6pMhIHD457whWM7/GUlEks1hI9xj5w3zbc4uuMKXGisksZk8DzP2UyGbGqNsQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-whitespace/readme.md",
+        "sourceReadmeSHA256": "77b83b03ea56d1870eefce2db8170f8a8f5eb8afcd2d6b731b1ba81bf2afff80"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-1.1.0.tgz"
+    },
+    "micromark-util-character@1.2.0": {
+      "dependencies": [
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-lXraTwcX3yH/vMDaFWCQJP1uIszLVebzUa3ZHdrgxr7KEU/9mL4mVgCpGbyhvNLNlauROiNUq7WN5u7ndbY6xg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-character/readme.md",
+        "sourceReadmeSHA256": "260801096cbbc2a108e64aae381a7d976eb13e74d4b4e73f25450ab33f4bc3e3"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-1.2.0.tgz"
+    },
+    "micromark-util-chunked@1.1.0": {
+      "dependencies": [
+        "micromark-util-symbol@1.1.0"
+      ],
+      "integrity": "sha512-Ye01HXpkZPNcV6FiyoW2fGZDUw4Yc7vT0E9Sad83+bEDiCJ1uXu0S3mr8WLpsz3HaG3x2q0HM6CTuPdcZcluFQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-chunked/readme.md",
+        "sourceReadmeSHA256": "2fabde320dc06960174206758c50bf989d4ff2e6ce88d4b7f8b84f862f197be5"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-1.1.0.tgz"
+    },
+    "micromark-util-classify-character@1.1.0": {
+      "dependencies": [
+        "micromark-util-character@1.2.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-SL0wLxtKSnklKSUplok1WQFoGhUdWYKggKUiqhX+Swala+BtptGCu5iPRc+xvzJ4PXE/hwM3FNXsfEVgoZsWbw==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-classify-character/readme.md",
+        "sourceReadmeSHA256": "90b29d04189c828a701dad38b179bb9c459b097f6a1e387ec036bffaf0e0eb45"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-1.1.0.tgz"
+    },
+    "micromark-util-combine-extensions@1.1.0": {
+      "dependencies": [
+        "micromark-util-chunked@1.1.0",
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-Q20sp4mfNf9yEqDL50WwuWZHUrCO4fEyeDCnMGmG5Pr0Cz15Uo7KBs6jq+dq0EgX4DPwwrh9m0X+zPV1ypFvUA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-combine-extensions/readme.md",
+        "sourceReadmeSHA256": "2d93628457284269bcc3b176e1184d6c5b041f0897812fa4187157f028dfe608"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-1.1.0.tgz"
+    },
+    "micromark-util-decode-numeric-character-reference@1.1.0": {
+      "dependencies": [
+        "micromark-util-symbol@1.1.0"
+      ],
+      "integrity": "sha512-m9V0ExGv0jB1OT21mrWcuf4QhP46pH1KkfWy9ZEezqHKAxkj4mPCy3nIH1rkbdMlChLHX531eOrymlwyZIf2iw==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-decode-numeric-character-reference/readme.md",
+        "sourceReadmeSHA256": "7c919a1d3dcba1bb3cdf3ca472a1fae095ac7ac0f318d4b938b36c302d4fc18b"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-1.1.0.tgz"
+    },
+    "micromark-util-decode-string@1.1.0": {
+      "dependencies": [
+        "decode-named-character-reference@1.0.2",
+        "micromark-util-character@1.2.0",
+        "micromark-util-decode-numeric-character-reference@1.1.0",
+        "micromark-util-symbol@1.1.0"
+      ],
+      "integrity": "sha512-YphLGCK8gM1tG1bd54azwyrQRjCFcmgj2S2GoJDNnh4vYtnL38JS8M4gpxzOPNyHdNEpheyWXCTnnTDY3N+NVQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-decode-string/readme.md",
+        "sourceReadmeSHA256": "3e4100904c850d9841e01c1845701336bf5fa7af58e13ff02a922eb0263e6a22"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-1.1.0.tgz"
+    },
+    "micromark-util-encode@1.1.0": {
+      "integrity": "sha512-EuEzTWSTAj9PA5GOAs992GzNh2dGQO52UvAbtSOMvXTxv3Criqb6IOzJUBCmEqrrXSblJIJBbFFv6zPxpreiJw==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-encode/readme.md",
+        "sourceReadmeSHA256": "3e9966496758d00f502bcfd790febe043a0ac3f35fe79392041501cf540e4f58"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-1.1.0.tgz"
+    },
+    "micromark-util-html-tag-name@1.2.0": {
+      "integrity": "sha512-VTQzcuQgFUD7yYztuQFKXT49KghjtETQ+Wv/zUjGSGBioZnkA4P1XXZPT1FHeJA6RwRXSF47yvJ1tsJdoxwO+Q==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-html-tag-name/readme.md",
+        "sourceReadmeSHA256": "feb9988d1032bd39863b7e13011183b9796cad5401dfab2efdf3324400f677e1"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-1.2.0.tgz"
+    },
+    "micromark-util-normalize-identifier@1.1.0": {
+      "dependencies": [
+        "micromark-util-symbol@1.1.0"
+      ],
+      "integrity": "sha512-N+w5vhqrBihhjdpM8+5Xsxy71QWqGn7HYNUvch71iV2PM7+E3uWGox1Qp90loa1ephtCxG2ftRV/Conitc6P2Q==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-normalize-identifier/readme.md",
+        "sourceReadmeSHA256": "0ec98e15faa8d94343bafa66d5663020fa3b1ecf7ed47deb35a3678766750e38"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-1.1.0.tgz"
+    },
+    "micromark-util-resolve-all@1.1.0": {
+      "dependencies": [
+        "micromark-util-types@1.1.0"
+      ],
+      "integrity": "sha512-b/G6BTMSg+bX+xVCshPTPyAu2tmA0E4X98NSR7eIbeC6ycCqCeE7wjfDIgzEbkzdEVJXRtOG4FbEm/uGbCRouA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-resolve-all/readme.md",
+        "sourceReadmeSHA256": "aea88e2e195b7823c59e43e8474661d67be81bb6fdc4a4ea86d3da5bfd2930af"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-1.1.0.tgz"
+    },
+    "micromark-util-sanitize-uri@1.2.0": {
+      "dependencies": [
+        "micromark-util-character@1.2.0",
+        "micromark-util-encode@1.1.0",
+        "micromark-util-symbol@1.1.0"
+      ],
+      "integrity": "sha512-QO4GXv0XZfWey4pYFndLUKEAktKkG5kZTdUNaTAkzbuJxn2tNBOr+QtxR2XpWaMhbImT2dPzyLrPXLlPhph34A==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-sanitize-uri/readme.md",
+        "sourceReadmeSHA256": "c2a46f8a02d132809030ea30a9e48ec9be8e765a94b29b82c330623a93b9b2ab"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-1.2.0.tgz"
+    },
+    "micromark-util-subtokenize@1.1.0": {
+      "dependencies": [
+        "micromark-util-chunked@1.1.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0",
+        "uvu@0.5.6"
+      ],
+      "integrity": "sha512-kUQHyzRoxvZO2PuLzMt2P/dwVsTiivCK8icYTeR+3WgbuPqfHgPPy7nFKbeqRivBvn/3N3GBiNC+JRTMSxEC7A==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-subtokenize/readme.md",
+        "sourceReadmeSHA256": "771ac98193e83713421b2d6680b9e0dcc680d1f9fbf6d73f85e19025a540f989"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-1.1.0.tgz"
+    },
+    "micromark-util-symbol@1.1.0": {
+      "integrity": "sha512-uEjpEYY6KMs1g7QfJ2eX1SQEV+ZT4rUD3UcF6l57acZvLNK7PBZL+ty82Z1qhK1/yXIY4bdx04FKMgR0g4IAag==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-symbol/readme.md",
+        "sourceReadmeSHA256": "dde7dbd42a4a7ffab73edf7dcce86d08bfc75af5442dacaf916a41b22dd22986"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-1.1.0.tgz"
+    },
+    "micromark-util-types@1.1.0": {
+      "integrity": "sha512-ukRBgie8TIAcacscVHSiddHjO4k/q3pnedmzMQ4iwDcK0FtFCohKOlFbaOL/mPgfnPsL3C1ZyxJa4sbWrBl3jg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-types/readme.md",
+        "sourceReadmeSHA256": "9c25a6f994c284b3c1baa04f74600506d288ee04ad777ca374d0783b1f0f077e"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-1.1.0.tgz"
+    },
+    "micromark@3.2.0": {
+      "dependencies": [
+        "debug@4.3.4",
+        "decode-named-character-reference@1.0.2",
+        "micromark-core-commonmark@1.1.0",
+        "micromark-factory-space@1.1.0",
+        "micromark-util-character@1.2.0",
+        "micromark-util-chunked@1.1.0",
+        "micromark-util-combine-extensions@1.1.0",
+        "micromark-util-decode-numeric-character-reference@1.1.0",
+        "micromark-util-encode@1.1.0",
+        "micromark-util-normalize-identifier@1.1.0",
+        "micromark-util-resolve-all@1.1.0",
+        "micromark-util-sanitize-uri@1.2.0",
+        "micromark-util-subtokenize@1.1.0",
+        "micromark-util-symbol@1.1.0",
+        "micromark-util-types@1.1.0",
+        "uvu@0.5.6"
+      ],
+      "integrity": "sha512-uD66tJj54JLYq0De10AhWycZWGQNUvDI55xPgk2sQM5kn1JYlhbCMTtEeT27+vAhW2FBQxLlOmS3pmA7/2z4aA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/mdast-util-from-markdown-1.3.1.txt",
+        "origin": "shared-license",
+        "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+        "source": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/license",
+        "sourceReadme": "https://github.com/micromark/micromark/blob/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark/readme.md",
+        "sourceReadmeSHA256": "376f96980163d537fd0c79a3ca36dd3091766e9aacb33901af475247a72b0502"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/micromark/-/micromark-3.2.0.tgz"
+    },
+    "mri@1.2.0": {
+      "integrity": "sha512-tzzskb3bG8LvYGFF/mDTpq3jpI6Q9wc3LEmBaghu+DdCssd1FakN7Bc0hVNmEyGq1bq3RgfkCb3cmQLpNPOroA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/dequal-2.0.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae",
+        "source": "package/license.md"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/mri/-/mri-1.2.0.tgz"
+    },
+    "ms@2.1.2": {
+      "integrity": "sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/ms-2.1.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "6652830c2607c722b66f1b57de15877ab8fc5dca406cc5b335afeb365d0f32c1",
+        "source": "package/license.md"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/ms/-/ms-2.1.2.tgz"
+    },
+    "non-layered-tidy-tree-layout@2.0.2": {
+      "integrity": "sha512-gkXMxRzUH+PB0ax9dUN0yYF0S25BqeAYqhgMaLUFmpXLEk7Fcu8f4emJuOAY0V8kjDICxROIKsTAKsV/v355xw==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/non-layered-tidy-tree-layout-2.0.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "4f2be5251c6ca29343617220bce48bbbe814de871dc42435164442a0c007d11e",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/non-layered-tidy-tree-layout/-/non-layered-tidy-tree-layout-2.0.2.tgz"
+    },
+    "robust-predicates@3.0.2": {
+      "integrity": "sha512-IXgzBWvWQwE6PrDI05OvmXUIruQTcoMDzRsOd5CDvHCVLcLHMTSYvOK5Cm46kWqlV3yAbuSpBZdJ5oP5OUoStg==",
+      "licenseField": "Unlicense",
+      "notice": {
+        "file": "licenses/robust-predicates-3.0.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/robust-predicates/-/robust-predicates-3.0.2.tgz"
+    },
+    "rw@1.3.3": {
+      "integrity": "sha512-PdhdWy89SiZogBLaw42zdeqtRJ//zFd2PgQavcICDUgJT5oW10QCRKbJ6bg4r0/UY2M6BWd5tkxuGFRvCkgfHQ==",
+      "licenseField": "BSD-3-Clause",
+      "notice": {
+        "file": "licenses/rw-1.3.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "e273680c43c2ab5bb3b50af28de6a08000b333396834db7bf6129cd6f130c9cd",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/rw/-/rw-1.3.3.tgz"
+    },
+    "sade@1.8.1": {
+      "dependencies": [
+        "mri@1.2.0"
+      ],
+      "integrity": "sha512-xal3CZX1Xlo/k4ApwCFrHVACi9fBqJ7V+mwhBsuf/1IOKbBy098Fex+Wa/5QMubw09pSZ/u8EY8PWgevJsXp1A==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/sade-1.8.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "ba573393f24555ac0528612ad39665fab5bdcc80330a61096024bbf5f736526d",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/sade/-/sade-1.8.1.tgz"
+    },
+    "safer-buffer@2.1.2": {
+      "integrity": "sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/safer-buffer-2.1.2.txt",
+        "origin": "npm-tarball",
+        "sha256": "4bc935e71be198c67ddf3c2b5fddb195f6edc182bfc155a96a6db61b44b494b9",
+        "source": "package/LICENSE"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz"
+    },
+    "stylis@4.3.1": {
+      "integrity": "sha512-EQepAV+wMsIaGVGX1RECzgrcqRRU/0sYOHkeLsZ3fzHaHXZy4DaOOX0vOlGQdlsjkh3mFHAIlVimpwAs4dslyQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/stylis-4.3.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "88c579c6ee44b41137a21321190d177982e5b17d4fa1b83a4a2e3ea325a8fc9a",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/stylis/-/stylis-4.3.1.tgz"
+    },
+    "supports-color@8.1.1": {
+      "dependencies": [
+        "has-flag@4.0.0"
+      ],
+      "integrity": "sha512-MpUEN2OodtUzxvKQl72cUF7RQ5EiHsGvSsVG0ia9c5RbWGL2CI4C7EpPS8UTBIplnlzZiNuV56w+FuNxy3ty2Q==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/supports-color-8.1.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/supports-color/-/supports-color-8.1.1.tgz"
+    },
+    "ts-dedent@2.2.0": {
+      "integrity": "sha512-q5W7tVM71e2xjHZTlgfTDoPF/SmqKG5hddq9SzR49CH2hayqRKJtQ4mtRlSxKaJlR/+9rEM+mnBHf7I2/BQcpQ==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/ts-dedent-2.2.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "eff13095d9d762c3bd9dda74370c81e2130c28f2691bc455603abf973bac25b9",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/ts-dedent/-/ts-dedent-2.2.0.tgz"
+    },
+    "unist-util-stringify-position@3.0.3": {
+      "integrity": "sha512-k5GzIBZ/QatR8N5X2y+drfpWG8IDBzdnVj6OInRNWm1oXrzydiaAT2OQiA8DPRRZyAKb9b6I2a6PxYklZD0gKg==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/unist-util-stringify-position-3.0.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-3.0.3.tgz"
+    },
+    "uuid@9.0.1": {
+      "integrity": "sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/uuid-9.0.1.txt",
+        "origin": "npm-tarball",
+        "sha256": "beaa6b04fb82e41dd2ad679e19e27953afb5999b1abbb455b6564e78ebfeb332",
+        "source": "package/LICENSE.md"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/uuid/-/uuid-9.0.1.tgz"
+    },
+    "uvu@0.5.6": {
+      "dependencies": [
+        "dequal@2.0.3",
+        "diff@5.1.0",
+        "kleur@4.1.5",
+        "sade@1.8.1"
+      ],
+      "integrity": "sha512-+g8ENReyr8YsOc6fv/NVJs2vFdHBnBNdfE49rshrTzDWOlUx4Gq7KOS2GD8eqhy2j+Ejq29+SbKH8yjkAqXqoA==",
+      "licenseField": "MIT",
+      "notice": {
+        "file": "licenses/dequal-2.0.3.txt",
+        "origin": "npm-tarball",
+        "sha256": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae",
+        "source": "package/license"
+      },
+      "role": "transitive",
+      "tarball": "https://registry.npmjs.org/uvu/-/uvu-0.5.6.tgz"
+    },
+    "web-worker@1.3.0": {
+      "integrity": "sha512-BSR9wyRsy/KOValMgd5kMyr3JzpdeoR9KVId8u5GVlTTAtNChlsE4yTxeY7zMdNSyOmoKBv8NH2qeRY9Tg+IaA==",
+      "licenseField": "Apache-2.0",
+      "notice": {
+        "file": "licenses/web-worker-1.3.0.txt",
+        "origin": "npm-tarball",
+        "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+        "source": "package/LICENSE"
+      },
+      "role": "direct",
+      "tarball": "https://registry.npmjs.org/web-worker/-/web-worker-1.3.0.tgz"
+    }
+  },
+  "scope": "Conservative npm dependency inventory, not an exact list of Rollup output modules. See README.md.",
+  "vendored": {
+    "file": "web/vendor/mermaid.min.js",
+    "bytes": 3338693,
+    "sha256": "e066c8666a47c93686907e351326aa0802e65d9128c07780e867e21498529fa9",
+    "patch": "third-party/mermaid/decoder/patch.json",
+    "note": "The mermaid entry describes the original npm input. The vendored file replaces the embedded numeric entity decoder only."
+  }
+}

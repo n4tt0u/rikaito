@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>対話履歴 - rikaito</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .history-content {
+      display: flex;
+      flex-direction: column;
+      gap: var(--section-gap);
+    }
+
+    .history-turn-header {
+      flex-wrap: wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .history-compare {
+      margin-left: auto;
+    }
+
+    .history-comparing .app-main {
+      max-width: calc(2 * var(--max-content-width));
+    }
+
+    .history-comparing .history-content {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+    }
+
+    .history-comparing .history-content > :not(.compare-before, .compare-after),
+    .history-comparing .history-turn-header > .history-compare {
+      display: none;
+    }
+
+    .compare-before, .compare-after {
+      overflow-wrap: anywhere;
+      overflow-x: auto;
+    }
+
+    .compare-before .history-turn-badge::before { content: "比較元・"; }
+    .compare-after .history-turn-badge::before { content: "比較先・"; }
+
+    @media (max-width: 800px) {
+      .history-comparing .history-content {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .history-subbar-inner {
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .history-subbar-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      flex-wrap: wrap;
+    }
+
+    .history-filters, .history-session-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .history-filters {
+      flex-wrap: wrap;
+    }
+
+    .history-filters small {
+      flex-basis: 100%;
+      color: var(--text-muted);
+    }
+
+    .history-search, .history-favorite {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-medium);
+      border-radius: 8px;
+      font: inherit;
+    }
+
+    .history-search {
+      flex: 1 1 15rem;
+      min-width: 0;
+      padding: 0.6rem 0.8rem;
+    }
+
+    .history-favorite {
+      flex: none;
+      width: 44px;
+      height: 44px;
+      cursor: pointer;
+      font-size: 1.4rem;
+    }
+
+    .history-favorite[aria-pressed="true"], .history-favorite:hover {
+      color: var(--primary-accent-text);
+      border-color: var(--primary-border);
+    }
+
+    .history-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      list-style: none;
+    }
+
+    .history-session-link {
+      flex: 1;
+      min-width: 0;
+      overflow-wrap: anywhere;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      padding: 1.1rem 1.25rem;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .history-session-link:hover {
+      border-color: var(--primary-border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .history-session-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .history-session-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .history-session-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.825rem;
+      color: var(--text-muted);
+    }
+
+    .history-empty-card {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 2rem 1.25rem;
+    }
+
+    /* History turns are read-only; keep default cursor on figures. */
+    .history-turn-body img[src],
+    .history-turn-body svg:not(svg svg) {
+      cursor: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-layout">
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="header-brand">
+          <span class="brand-logo" aria-hidden="true">💡</span>
+          <h1 id="history-title" class="screen-title">対話履歴</h1>
+        </div>
+        <div class="header-actions">
+          <a
+            id="history-live-link"
+            class="history-back-link hidden"
+            href="/"
+          >&larr; ライブ画面へ戻る</a>
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            aria-label="カラーテーマを切り替え"
+            title="Gruvbox Dark / Light 切替"
+          >☀</button>
+        </div>
+      </div>
+      <div id="history-subbar" class="status-strip hidden">
+        <div class="status-strip-inner history-subbar-inner">
+          <a id="history-back-link" class="history-back-link" href="/sessions">&larr; 一覧へ戻る</a>
+          <button type="button" id="history-compare-end" class="history-back-link hidden">比較を終了</button>
+          <div class="history-subbar-meta">
+            <div id="history-status-badge" class="status-badge badge-closed">
+              <span class="badge-dot"></span>
+              <span class="badge-text"></span>
+            </div>
+            <span id="history-meta-info"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <div id="history-loading" class="status-banner idle-banner" role="status" aria-live="polite">
+        <div class="banner-content">
+          <strong>読み込み中...</strong>
+        </div>
+      </div>
+
+      <div id="history-error" class="error-banner hidden" role="alert">
+        <span class="error-icon" aria-hidden="true">⚠️</span>
+        <div class="error-content">
+          <p id="history-error-text" class="error-text"></p>
+        </div>
+      </div>
+
+      <div id="history-content" class="history-content"></div>
+    </main>
+
+    <footer class="app-footer">
+      <p class="footer-text">rikaito &mdash; Interactive AI-Human Dialogue Workspace</p>
+    </footer>
+  </div>
+
+  <script src="/sanitize.js"></script>
+  <script src="/draw-render.js"></script>
+  <script src="/charts.js"></script>
+  <script src="/code.js"></script>
+  <script src="/table.js"></script>
+  <script src="/tabs.js"></script>
+  <script src="/steps.js"></script>
+  <script src="/vendor/mermaid.min.js"></script>
+  <script src="/mermaid.js"></script>
+  <script src="/theme.js"></script>
+  <script src="/history.js"></script>
+</body>
+</html>

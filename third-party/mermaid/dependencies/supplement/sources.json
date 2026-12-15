@@ -1,0 +1,168 @@
+{
+  "inspection": {
+    "path": "package/dist/mermaid.js",
+    "role": "Unminified UMD from the same verified npm archive; descriptive evidence, not a source map for the minified bundle.",
+    "sha256": "54248aac302c12cde99ac3ab934eb6b7ca76d74492c58736857b9ddd48e648c8"
+  },
+  "notices": {
+    "Apache-2.0.txt": {
+      "origin": "https://github.com/facebook/react/blob/3845e214a481381694de66ef6ce16ff7f5f139d5/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "KaTeX-SVG-header.txt": {
+      "integrity": "sha512-pQpZbdBu7wCTmQUh7ufPmLr0pFoObnGUoL/yhtwJDgmmQpbkg/0HSVti25Fu4rmd1oCR6NGWe9vqTWuWv3GcNA==",
+      "location": "package/src/stretchy.ts",
+      "note": "Complete SVG adaptation credit and license lines.",
+      "origin": "https://registry.npmjs.org/katex/-/katex-0.16.45.tgz",
+      "package": "katex@0.16.45",
+      "sha256": "20fd501e95215d639860126b9f148c8ff53c80ef91318cf87de7fc61e7833ca2"
+    },
+    "KaTeX-utils-header.txt": {
+      "integrity": "sha512-pQpZbdBu7wCTmQUh7ufPmLr0pFoObnGUoL/yhtwJDgmmQpbkg/0HSVti25Fu4rmd1oCR6NGWe9vqTWuWv3GcNA==",
+      "location": "package/src/utils.ts",
+      "note": "Verbatim lines 8–8",
+      "origin": "https://registry.npmjs.org/katex/-/katex-0.16.45.tgz",
+      "package": "katex@0.16.45",
+      "sha256": "57b066dffd08aa0ce0bc9b2ff4a942f9b974c2d8dcf501f9f17608ff03dc8151"
+    },
+    "OFL-1.1.txt": {
+      "origin": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/OFL-1.1.txt",
+      "sha256": "8eea8287e5876b539670cadb82e99f9a7afddec6f6730811be1daf25d2e9bcfd"
+    },
+    "argparse-header.txt": {
+      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==",
+      "location": "package/argparse.js",
+      "note": "Verbatim lines 6–7",
+      "origin": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
+      "package": "argparse@2.0.1",
+      "sha256": "364afd07e3b4960e153f4f99792a9921862192c7446f1b902b078e12a3b9118a"
+    },
+    "cc-by-sa-3.0.txt": {
+      "origin": "https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt",
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    },
+    "cc-by-sa-4.0.txt": {
+      "origin": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt",
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    },
+    "esbuild.txt": {
+      "integrity": "sha512-ceqxoedUrcayh7Y7ZX6NdbbDzGROiyVBgC4PriJThBKSVPWnnFHZAkfI1lJT8QFkOwH4qOS2SJkS4wvpGl8BpA==",
+      "location": "package/LICENSE.md",
+      "origin": "https://registry.npmjs.org/esbuild/-/esbuild-0.18.20.tgz",
+      "package": "esbuild@0.18.20",
+      "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+    },
+    "jison-MIT.txt": {
+      "integrity": "sha512-FKkCiJvozgC7VTHhMJ00a0/IApSxhlGsFIshLW6trWJ8ONX2TQJBBz6DlcO1Gffy4w9LT+uL+PA+CVnUSJMF7w==",
+      "location": "package/README.md",
+      "note": "Entire License section in original Markdown, excluding footnote.",
+      "origin": "https://registry.npmjs.org/jison/-/jison-0.4.18.tgz",
+      "package": "jison@0.4.18",
+      "sha256": "e9ffd601ea0733d845ef1bc70d8e5eaf9f8dd20609670ca1b5134b560592b360"
+    },
+    "jison-lex-declaration.txt": {
+      "integrity": "sha512-EBh5wrXhls1cUwROd5DcDHR1sG7CdsCFSqY1027+YA1RGxz+BX2TDLAhdsQf40YEtFDGoiO0Qm8PpnBl2EzDJw==",
+      "location": "package/README.md",
+      "note": "Complete license section; the published lexer README names MIT, without a separate license file.",
+      "origin": "https://registry.npmjs.org/jison-lex/-/jison-lex-0.3.4.tgz",
+      "package": "jison-lex@0.3.4",
+      "sha256": "9460b46c81abf51929df8ba2ab7ec320e875a37c10aa2971834b860ca33e6763"
+    },
+    "layout-geometry-header.txt": {
+      "integrity": "sha512-8h2oVEZNktL4BH2JCOI90iD1yXwL6iNW7KcCKT2QZgQJR2vbqDsldCTPRU9NifTCqHZci57XvQQ15YTu+sTYPg==",
+      "location": "package/layout-base.js",
+      "note": "Verbatim lines 1614–1619",
+      "origin": "https://registry.npmjs.org/layout-base/-/layout-base-1.0.2.tgz",
+      "package": "layout-base@1.0.2",
+      "sha256": "21feb5c9ebacae92ef47462d7460d63b059e65797f639c3d66ab0f2f1059bed0"
+    },
+    "quickselect-ISC.txt": {
+      "integrity": "sha512-RKJ22hX8mHe3Y6wH/N3wCM6BWtjaxIyyUIkpHOvfFnxdI4yD4tBXEBKSbriGujF6jnSVkJrffuo6vxACiSSxIw==",
+      "location": "package/LICENSE",
+      "origin": "https://registry.npmjs.org/quickselect/-/quickselect-2.0.0.tgz",
+      "package": "quickselect@2.0.0",
+      "sha256": "597034cb7c11c916ad407344ea99a0b08e3c443a6b4421460f1d23c411c69707"
+    },
+    "react-escapeTextForBrowser.txt": {
+      "location": "Full header, including the copyright, license and module annotations",
+      "origin": "https://github.com/facebook/react/blob/3845e214a481381694de66ef6ce16ff7f5f139d5/src/utils/escapeTextForBrowser.js",
+      "sha256": "33d5825a700148c68469437aec0fe633f67471ec6c3de8939e9b406941585ad0"
+    },
+    "react-hyphenate.txt": {
+      "location": "Full header, including the copyright, license and module annotations",
+      "origin": "https://github.com/facebook/react/blob/3845e214a481381694de66ef6ce16ff7f5f139d5/src/vendor/core/hyphenate.js",
+      "sha256": "f34d72ba9d8670f3062b39a117aac1fdde54204131646458db2f6e77658478b0"
+    },
+    "rollup-core.txt": {
+      "integrity": "sha512-d7zhvo1OUY2SXSM6pfNjgD5+d0Nz87CUp4mt8l/GgVP3oBsPwzNvSzyu1me6BSG9JIgWNTVcafIXBIyM8yQ3yw==",
+      "location": "package/LICENSE.md",
+      "note": "Complete core license section; this is not a redistribution of the build tool.",
+      "origin": "https://registry.npmjs.org/rollup/-/rollup-3.28.0.tgz",
+      "package": "rollup@3.28.0",
+      "sha256": "fc8fd0d985d3146b86eed96623037b1867a4f3e5ec2075dddca654f09300cc76"
+    },
+    "rollup-plugin-commonjs.txt": {
+      "integrity": "sha512-tBCZBNSBbHQkaGyhGCDUGqeo2ph8Fstyp6FMSvTtsXeZSPpSMGlviAOav2hxVTqFcx8Hj/twtWKsMJXNY0xI8w==",
+      "location": "package/LICENSE.md",
+      "note": "Entire @rollup/plugin-commonjs section of the Vite distribution.",
+      "origin": "https://registry.npmjs.org/vite/-/vite-4.5.2.tgz",
+      "package": "vite@4.5.2",
+      "sha256": "c4ef06df09aca8b933c642060f01f7259cbe971568dda33e5fa217c2e0c20fdd"
+    },
+    "shapefile-BSD.txt": {
+      "integrity": "sha512-qfhU76+78ynshGR+774Sl+C7qyn1jSncTMcvhIKP8S5aOlL+QoQYLS5aVsjVv3yWlabQHgDAhATk3k2yK4B4OQ==",
+      "location": "package/LICENSE.txt",
+      "origin": "https://registry.npmjs.org/shapefile/-/shapefile-0.6.2.tgz",
+      "package": "shapefile@0.6.2",
+      "sha256": "c16529a9d5b8802982abd714a6823344e24b0cb5131596bc343927ead605d708"
+    },
+    "textwrap-header.txt": {
+      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==",
+      "location": "package/lib/textwrap.js",
+      "note": "Verbatim lines 10–13",
+      "origin": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
+      "package": "argparse@2.0.1",
+      "sha256": "6b2e7dffd55a21450c42af08540e7db56d394da3ac9903833c01a8bfc88be35d"
+    },
+    "topojson-client-BSD.txt": {
+      "integrity": "sha512-2phZ98wg/iKvsWxbB6JQcq0/N0f+sRx8ZogdvjCg+CjaJdmV0knP0OQwK5XbgnytAPx5lPZk41kiWpgH2w9FHg==",
+      "location": "package/LICENSE.md",
+      "origin": "https://registry.npmjs.org/topojson-client/-/topojson-client-3.0.0.tgz",
+      "package": "topojson-client@3.0.0",
+      "sha256": "f037f99927dd7415275d1d14a4f4c7e162861594583ef255b1a28cb0716e1cfe"
+    },
+    "uuid-sha1-credit.txt": {
+      "integrity": "sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==",
+      "location": "package/dist/sha1-browser.js",
+      "note": "Adaptation credit.",
+      "origin": "https://registry.npmjs.org/uuid/-/uuid-9.0.1.tgz",
+      "package": "uuid@9.0.1",
+      "sha256": "c0514895bf6aec6f395ecb49f6233c4e01ff933794c305df553b00175bff6cbc"
+    },
+    "veness-MIT.txt": {
+      "origin": "https://raw.githubusercontent.com/chrisveness/crypto/212f60c2bb7a751af4b0ee2efb6cf8b06e783c7b/LICENSE",
+      "sha256": "3cac8a426b3c52d8c7686ad2d6c599ac8cc86ec69d769c12a050ca7e31e40ff1"
+    },
+    "veness-SHA1-header.txt": {
+      "location": "First five lines of SHA-1 source.",
+      "origin": "https://raw.githubusercontent.com/chrisveness/crypto/212f60c2bb7a751af4b0ee2efb6cf8b06e783c7b/sha1.js",
+      "sha256": "76c9f84dcbb1f830de91524ba22853cf930c2ca0df726760c5213a2e709a6409"
+    },
+    "vite-core.txt": {
+      "integrity": "sha512-tBCZBNSBbHQkaGyhGCDUGqeo2ph8Fstyp6FMSvTtsXeZSPpSMGlviAOav2hxVTqFcx8Hj/twtWKsMJXNY0xI8w==",
+      "location": "package/LICENSE.md",
+      "note": "Complete core license section; this is not a redistribution of the build tool.",
+      "origin": "https://registry.npmjs.org/vite/-/vite-4.5.2.tgz",
+      "package": "vite@4.5.2",
+      "sha256": "6eeefbb3b5c4e2e2743557e2bac384c2f578387bd6af407042379696a4b7af53"
+    },
+    "web-worker-header.txt": {
+      "integrity": "sha512-BSR9wyRsy/KOValMgd5kMyr3JzpdeoR9KVId8u5GVlTTAtNChlsE4yTxeY7zMdNSyOmoKBv8NH2qeRY9Tg+IaA==",
+      "location": "package/browser.js",
+      "note": "Copyright and Apache-2.0 header.",
+      "origin": "https://registry.npmjs.org/web-worker/-/web-worker-1.3.0.tgz",
+      "package": "web-worker@1.3.0",
+      "sha256": "6e31ca420ac6d3164b4ea2eeef1220b101338d0975584dfd9ad62a21f224637c"
+    }
+  }
+}
