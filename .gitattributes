@@ -1,3 +1,5 @@
+* text=auto eol=lf
+
 # Preserve the derived Mermaid bundle and its upstream license byte-for-byte on every platform.
 web/vendor/mermaid.min.js -text
 web/vendor/MERMAID-LICENSE.txt -text
