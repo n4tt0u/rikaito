@@ -208,13 +208,6 @@
     return String(value).replace(/\r\n?/g, '\n').trim();
   }
 
-  function handleTextareaKeydown(e) {
-    if (isComposingEvent(e)) return;
-    if (e.key === 'Enter' && !e.shiftKey && !e.ctrlKey && !e.metaKey && !e.altKey) {
-      e.preventDefault();
-    }
-  }
-
   function renderRanking(doc, card, options, onChange) {
     const group = doc.createElement('div');
     group.className = 'ranking';
@@ -384,6 +377,9 @@
       card.appendChild(hint);
       input.setAttribute('aria-describedby', hint.id);
       if (min != null && min >= 0) input.inputMode = 'numeric';
+      input.addEventListener('keydown', e => {
+        if (e.key === 'Enter' && !isComposingEvent(e) && !isSubmitShortcut(e)) e.preventDefault();
+      });
       let quick = null;
       input.addEventListener('input', () => { quick = null; });
       return {
@@ -451,7 +447,6 @@
 
     const field = q.number ? renderNumber(q.number)
       : q.multiple || q.ranking ? renderSelection() : renderText();
-    input.addEventListener('keydown', handleTextareaKeydown);
     input.addEventListener('input', changed);
     if (q.matrix) {
       input.hidden = true;
@@ -1427,10 +1422,18 @@
         noteCard?.addEventListener('drop', attachImage);
         imageRemove?.addEventListener('click', () => setImage(null));
         noteInputEl.addEventListener('input', saveForm);
-        noteInputEl.addEventListener('keydown', handleTextareaKeydown);
       }
 
       bodyContentEl?.addEventListener('toggle', history.pauseClosedDetailsMedia, true);
+
+      // The comment dialog stops key events before they reach the answer shortcut.
+      const commentInput = doc.getElementById('comment-input');
+      commentInput?.addEventListener('keydown', (e) => {
+        if (!isSubmitShortcut(e) || !commentInput.value.trim()) return;
+        e.preventDefault();
+        const button = commentInput.form.querySelector('button[type="submit"]');
+        if (!e.repeat && !button.disabled) commentInput.form.requestSubmit(button);
+      });
 
       win.addEventListener('keydown', (e) => {
         // A blank response is allowed through the explicit form button only.
@@ -1478,8 +1481,8 @@
 
     function init() {
       theme.init();
-      if (submitShortcutModEl) {
-        submitShortcutModEl.textContent = isMacPlatform(nav) ? '⌘' : 'Ctrl';
+      for (const mod of [submitShortcutModEl, doc.getElementById('comment-shortcut-mod')]) {
+        if (mod) mod.textContent = isMacPlatform(nav) ? '⌘' : 'Ctrl';
       }
       updatePageDrawButtonState();
       updateCloseButtonState();

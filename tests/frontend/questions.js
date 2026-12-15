@@ -104,7 +104,7 @@ test('each question input is named by its own question text via aria-label', () 
   });
 });
 
-test('plain Enter is suppressed while Shift+Enter allows newline in both question and note textareas', () => {
+test('Enter and Shift+Enter allow newlines in both question and note textareas', () => {
   let submitCount = 0;
   const { env, byId, getEventSource } = createMockEnv(async () => {
     submitCount += 1;
@@ -129,7 +129,7 @@ test('plain Enter is suppressed while Shift+Enter allows newline in both questio
   for (const field of [qInput, noteInput]) {
     const plainEnter = createKeyEvent({ key: 'Enter' });
     field.emit('keydown', plainEnter);
-    assert.equal(plainEnter.defaultPrevented, true);
+    assert.equal(plainEnter.defaultPrevented, false);
 
     const shiftEnter = createKeyEvent({ key: 'Enter', shiftKey: true });
     field.emit('keydown', shiftEnter);
@@ -476,6 +476,11 @@ test('number questions keep invalid drafts, distinguish blank, zero and quick, a
     const root = byId.get('questions-container');
     assert.match(root.textContent, /0.*100.*人/);
     const [input, other] = root.querySelectorAll('.question-input');
+    for (const shiftKey of [false, true]) {
+      const enter = createKeyEvent({ key: 'Enter', shiftKey });
+      input.emit('keydown', enter);
+      assert.equal(enter.defaultPrevented, true);
+    }
     return { app, es, input, other, quick: root.querySelectorAll('.helper-btn')[3] };
   }
   const first = load();

@@ -1068,6 +1068,51 @@ test('別タブの確定通知が自分のPOSTより先に届いた場合も回�
   expect((await rikaito.wait(turn)).answers).toEqual([{ id: 'plan', text: '希望する案', answer: '案A' }]);
 });
 
+test('回答と全体コメントは Enter と Shift+Enter で改行し Ctrl+Enter でまとめて送信する', async ({ page, rikaito }) => {
+  const turn = await rikaito.present('改行');
+  await page.goto(turn.url);
+  const answer = page.getByRole('textbox', { name: '希望する案' });
+  const note = page.locator('#note-input');
+  for (const field of [answer, note]) {
+    await field.fill('一行目');
+    await field.press('Enter');
+    await field.press('Shift+Enter');
+    await field.press('A');
+    await expect(field).toHaveValue('一行目\n\nA');
+  }
+  await note.press('Control+Enter');
+  expect(await rikaito.wait(turn)).toMatchObject({
+    status: 'submitted', answers: [{ answer: '一行目\n\nA' }], note: '一行目\n\nA',
+  });
+});
+
+for (const drawing of [false, true]) {
+  test((drawing ? '矩形' : '文章選択') + 'のコメント欄は改行と送信のキー操作を回答欄と統一する', async ({ page, rikaito }) => {
+    const turn = await rikaito.present('確認', { body_html: '<p>料金</p>'.repeat(12) });
+    await page.goto(turn.url);
+    const answer = page.getByRole('textbox', { name: '希望する案' });
+    await answer.fill('回答の下書き');
+    if (drawing) {
+      await page.getByRole('button', { name: 'ページに描き込む', exact: true }).click();
+      await drawToolbarRectangle(page);
+      await page.locator('#page-draw-bar').getByRole('button', { name: 'コメントを書く', exact: true }).click();
+    } else {
+      await page.locator('#body-content p').first().evaluate(p => window.getSelection().selectAllChildren(p));
+      await page.locator('#comment-write').click();
+    }
+    const input = page.locator('#comment-input');
+    await input.fill('質問');
+    await input.press('Enter');
+    await expect(input).toHaveValue('質問\n');
+    await input.press('Shift+Enter');
+    await input.press('A');
+    await expect(input).toHaveValue('質問\n\nA');
+    await input.press(drawing ? 'Meta+Enter' : 'Control+Enter');
+    expect(await rikaito.wait(turn)).toMatchObject({ status: 'comment', thread: { messages: ['質問\n\nA'] } });
+    await expect(answer).toHaveValue('回答の下書き');
+  });
+}
+
 test('通常本文でEsc後に送信を取り消すと箇所コメントが残る', async ({ page, rikaito }) => {
   const turn = await rikaito.present('確認', { body_html: '<p>料金</p>' });
   await page.goto(turn.url);

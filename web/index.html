@@ -157,7 +157,7 @@
           <p id="answer-send-hint">回答・全体コメントと一緒に、残した描き込みも送ります。</p>
           <div class="form-actions">
             <div class="actions-hint">
-              入力があるときは <kbd id="submit-shortcut-mod" class="kbd-key">Ctrl</kbd> + <kbd class="kbd-key">Enter</kbd> で送信 / <kbd class="kbd-key">Shift</kbd> + <kbd class="kbd-key">Enter</kbd> で改行
+              <kbd class="kbd-key">Enter</kbd> で改行 / 入力があるときは <kbd id="submit-shortcut-mod" class="kbd-key">Ctrl</kbd> + <kbd class="kbd-key">Enter</kbd> で送信
             </div>
             <button type="submit" id="submit-btn" class="submit-btn" aria-describedby="answer-send-hint">
               <span class="submit-spinner hidden" id="submit-spinner"></span>
@@ -218,7 +218,9 @@
     <div id="comment-history"></div>
     <form id="comment-form"><label for="comment-input">質問・コメント</label>
       <textarea id="comment-input" class="note-textarea" rows="3"></textarea>
-      <p id="comment-send-hint">この箇所のコメントだけを送ります。回答の下書きは残ります。</p>
+      <p id="comment-send-hint">この箇所のコメントだけを送ります。回答の下書きは残ります。<br>
+        <kbd class="kbd-key">Enter</kbd> で改行 / 入力があるときは <kbd id="comment-shortcut-mod" class="kbd-key">Ctrl</kbd> + <kbd class="kbd-key">Enter</kbd> で送信
+      </p>
       <button type="submit" aria-describedby="comment-send-hint">コメントを送信</button>
     </form>
   </dialog>
