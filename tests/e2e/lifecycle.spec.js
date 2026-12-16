@@ -392,14 +392,15 @@ for (const persistence of [true, false]) {
       await expect(sheet).toBeVisible();
       expect(requests).toEqual([]);
       await input.fill('途中に坂道はありますか？');
-      await input.press('Control+Enter');
+      await input.press('Enter');
       expect(requests).toEqual([]);
+      await expect(input).toHaveValue('途中に坂道はありますか？\n');
       await page.keyboard.press('Escape');
       await expect(sheet).toBeHidden();
       await expect(answer).toHaveValue('電車');
       await select(sentences.first());
       await write.click();
-      await expect(input).toHaveValue('途中に坂道はありますか？');
+      await expect(input).toHaveValue('途中に坂道はありますか？\n');
       const [comment] = await Promise.all([rikaito.wait(turn), send.press('Enter')]);
       expect(comment).toMatchObject({
         status: 'comment',

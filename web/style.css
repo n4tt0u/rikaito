@@ -652,6 +652,7 @@ body {
   line-height: 1.4;
 }
 #body-interaction-hint, #comment-send-hint { margin-bottom: .6rem; }
+#comment-form .comment-actions-hint { margin: 0 0 .6rem; }
 
 /* Description / Body Section Typography & Elements */
 .body-card {
